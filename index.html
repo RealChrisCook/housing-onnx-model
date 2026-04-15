@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Housing Price Predictor</title>
+    <style>
+        body { font-family: Arial; max-width: 400px; margin: auto; }
+        input, select { width: 100%; padding: 6px; margin-bottom: 10px; }
+        button { padding: 10px; width: 100%; }
+    </style>
+</head>
+<body>
+
+<h2>Housing Price Predictor</h2>
+
+<label>Median Income: (1 = $10,000)</label>
+<input id="f1">
+
+<label>House Age (years):</label>
+<input id="f2">
+
+<label>Average Rooms:</label>
+<input id="f3">
+
+<label>Average Bedrooms:</label>
+<input id="f4">
+
+<label>Population:</label>
+<input id="f5">
+
+<label>People per Household:</label>
+<input id="f6">
+
+<label>City:</label>
+<select id="city">
+    <option value="34.05,-118.25">Los Angeles</option>
+    <option value="37.77,-122.42">San Francisco</option>
+    <option value="32.72,-117.16">San Diego</option>
+</select>
+
+<button onclick="predict()">Predict Price</button>
+
+<p id="result"></p>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
